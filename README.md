@@ -46,8 +46,9 @@ mismatch between this file and your work is not.
   - To-do app (side project): https://msb-341shulinrepo-todo.vercel.app
 - **Docs:**
   - Sprint 6 stranger test (21 test bookings, 17 sign-ups, willingness to pay, non-buyers, marketing spend):
-    `discovery/PengPal/sprint-6/` (findings.md plus four CSVs); sign-ups logged in the team's tracker
-    and a Supabase table
+    `discovery/PengPal/sprint-6/` (findings.md, five CSVs including the anonymized Supabase export,
+    and a screenshot of the sign-up form); source tracker in
+    `discovery/PengPal/PengPal_Validation_Tracker.xlsx`
   - Why Sprint 6 took no real payments (student visa): `decisions/007-no-revenue-while-on-student-visa.md`
   - Sprint 5 commitment retest: T19–T26 in `discovery/PengPal/Interviews/`, tallied in
     `discovery/PengPal/Interviews/findings-sprint-5.md`; go/drop bar in `decisions/006-sprint-5-go-drop-bar.md`
