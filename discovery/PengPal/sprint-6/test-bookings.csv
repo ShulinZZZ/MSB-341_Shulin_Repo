@@ -1,0 +1,22 @@
+booking_id,date,got_stuck,where_stuck,notes
+B01,2026-11-25,No,N/A,
+B02,2026-11-25,No,N/A,He wanted to add the appointment to his own google calendar.
+B03,2026-11-27,No,N/A,
+B04,2026-11-27,No,N/A,
+B05,2026-11-28,No,N/A,
+B06,2026-11-29,Yes,He did not know where to confirm the booking at first and then he figured out.,
+B07,2026-11-29,No,N/A,
+B08,2026-11-29,No,N/A,
+B09,2026-12-01,No,N/A,
+B10,2026-12-01,No,N/A,
+B11,2026-12-01,No,N/A,
+B12,2026-12-01,No,N/A,
+B13,2026-12-03,Yes,She wanted to change the booking date after clicked continue.,She also want to have the ability to reschedule the time a few days before their original appointment.
+B14,2026-12-03,No,N/A,
+B15,2026-12-04,No,N/A,
+B16,2026-12-04,No,N/A,
+B17,2026-12-05,Yes,N/A,
+B18,2026-12-07,No,N/A,
+B19,2026-12-08,Yes,He wanted to book an appointment a week later and there was no option for that.,"Add more options, maybe each host's availability calendar for customers to look into and select a date."
+B20,2026-12-09,No,N/A,
+B21,2026-12-09,No,N/A,

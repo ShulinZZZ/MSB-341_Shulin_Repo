@@ -2,7 +2,8 @@
 
 **Window:** Nov 27, 2026 to Dec 10, 2026
 **Sessions reviewed:** 3 across 1 project (Claude Code 3, Codex 0; 0 sessions excluded)
-**Not visible to this review:** nothing reported
+**Not visible to this review:** nothing reported at first. Added Dec 10: a validation spreadsheet,
+Supabase, Facebook groups, Instagram and posters.
 
 ## Where the work lives
 
@@ -63,8 +64,18 @@ On Dec 10, decision 007 recorded a change: because of student visa rules, the pr
 no real payments, and "paid call" is measured as recorded willingness to pay, with the calls
 scheduled after the sprint.
 
-The Dec 5 milestone was missed. As of Dec 10, the Dec 11 targets (15 sign-ups, 2 paid calls) have
-no recorded progress.
+**Update, Dec 10 (evening):** The work was tracked outside the repo, in a spreadsheet and in
+Supabase, and none of these sessions saw it. It was committed on Dec 10 to `discovery/PengPal/sprint-6/`:
+
+| Target | Recorded result |
+|---|---|
+| Stranger can find, book and reach payment by Dec 5 | 21 outside test bookings (Nov 25 – Dec 9); 4 got stuck |
+| 15 sign-ups, with timestamp and source | 17 (Facebook groups 6, posters 7, Instagram 4) |
+| 2 paid calls from strangers | 4 Instagram strangers said yes to $20; no money taken (decision 007); calls Dec 14–19 |
+| Every non-buyer asked what they'd use instead | 5 of 5 |
+
+Not done as planned: no Stripe record (decision 007), and no paid call was delivered in the window.
+The plan's Changes note was added on Dec 10, not when the change was made.
 
 ---
 

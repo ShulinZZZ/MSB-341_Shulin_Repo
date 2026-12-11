@@ -21,21 +21,11 @@ a brand new session act like a colleague who already knows what you are working 
 
 ## Current state
 
-- **This sprint's goal (Sprint 5, from Nov 11):** Rerun the commitment test with 8 travelers
-  whose trip is within 6 months and decide go or drop: go if 4 of 8 pay ($10 trip-pass deposit
-  or $20 pre-trip call) and don't ask for a refund within 7 days. Bar goes in decision 006 before
-  the first session. Also: same-day T-notes, spec 006 trip pass, friend-first pitch with a group
-  type, a delivered call if anyone pays, and a competitor positioning table. TAM/SAM/SOM moved
-  out (see sprints/sprint-5-plan.md).
-- **Where Sprint 5 stands (Nov 23):** 8 sessions ran Nov 16–19 (T19–T26); 5 of 8 paid, 1 has
-  passed the 7-day check, and the rest finish Nov 24 and Nov 26. The product lead called it a GO on
-  Nov 23, ahead of those checks (decision 006, Result); log the checks there.
-  $20 calls: T19's delivered Nov 18 (H1); T23 and T26 still to deliver. Spec 006, the group type, the sign-up form and
-  competitors.md are live or committed. The form needs a Formspree ID; spec 008 (Supabase) is a draft.
-- **Last sprint's result (Sprint 4):** Legal check, prototype v2, 3 Shanghai hosts, market.md
-  and mentor feedback done, but the commitment test couldn't show whether travelers pay: every
-  trip was in 2027, and the tallies contradicted each other (see
-  discovery/PengPal/findings-sprint-4.md and sprints/sprint-4-review.md).
+- **Sprint 6 (Nov 27 – Dec 10, closed):** Goal was strangers finding, booking and paying $20.
+  Results in discovery/PengPal/sprint-6/: 21 outside test bookings, 17 sign-ups (Supabase), 12 said
+  yes to $20 (4 Instagram strangers), 5 non-buyers' reasons. No real payments, per decision 007
+  (student visa). Review: sprints/sprint-6-review.md. Next: Sprint 7 plan.
+- **Sprint 5 result:** 5 of 8 travelers paid (T19–T26); GO called Nov 23 (decision 006).
 - **Live at:** https://shulinzzz.github.io/MSB-341_Shulin_Repo/product/pengpal/
 - **Biggest open risk:** Whether travelers will actually pay, not just say they will; after
   that, host verification and traveler safety. Hosts are unpaid language-exchange partners and

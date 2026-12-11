@@ -45,6 +45,9 @@ mismatch between this file and your work is not.
   - Gapmap with Knowledge Tree (prototype used in Sprint 2 tests): https://claude.ai/artifact/42hitm4hF1kYmTd2xPHfnx
   - To-do app (side project): https://msb-341shulinrepo-todo.vercel.app
 - **Docs:**
+  - Sprint 6 stranger test (21 test bookings, 17 sign-ups, willingness to pay, non-buyers, marketing spend):
+    `discovery/PengPal/sprint-6/` (findings.md plus four CSVs); sign-ups stored in Supabase
+  - Why Sprint 6 took no real payments (student visa): `decisions/007-no-revenue-while-on-student-visa.md`
   - Sprint 5 commitment retest: T19–T26 in `discovery/PengPal/Interviews/`, tallied in
     `discovery/PengPal/Interviews/findings-sprint-5.md`; go/drop bar in `decisions/006-sprint-5-go-drop-bar.md`
   - PengPal competitor positioning: `discovery/PengPal/competitors.md`

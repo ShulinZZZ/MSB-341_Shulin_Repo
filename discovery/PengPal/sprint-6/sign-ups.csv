@@ -1,0 +1,18 @@
+person_id,signed_up,source_channel,instagram_stranger,stored_in
+P01,2026-11-25 12:45,Facebook Group,No,Supabase
+P02,2026-11-25 14:55,Instagram comment,Yes,Supabase
+P03,2026-11-25 16:45,Poster/Flyer,No,Supabase
+P04,2026-11-26 10:34,Instagram comment,Yes,Supabase
+P05,2026-11-26 11:03,Facebook Group,No,Supabase
+P06,2026-11-26 15:21,Poster/Flyer,No,Supabase
+P07,2026-11-28 23:33,Instagram comment,Yes,Supabase
+P08,2026-11-29 19:22,Poster/Flyer,No,Supabase
+P09,2026-12-02 14:55,Poster/Flyer,No,Supabase
+P10,2026-12-03 16:23,Facebook Group,No,Supabase
+P11,2026-12-03 17:34,Poster/Flyer,No,Supabase
+P12,2026-12-03 20:24,Instagram comment,Yes,Supabase
+P13,2026-12-04 23:33,Poster/Flyer,No,Supabase
+P14,2026-12-05 15:32,Facebook Group,No,Supabase
+P15,2026-12-07 15:55,Poster,No,Supabase
+P16,2026-12-07 16:12,Facebook Group,No,Supabase
+P17,2026-12-07 20:34,Facebook Group,No,Supabase

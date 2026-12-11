@@ -21,3 +21,10 @@ instead.
   source field shows the channel they came from, so a reviewer can check it.
 
 **Predicted difficulty:** 3
+
+## Changes
+
+- **Dec 10:** Paid calls are measured as a stranger's yes to paying $20, with the call booked for
+  after the sprint, instead of a Stripe payment. The product lead is on a student visa and can't
+  legally take revenue in the US (decision 007). The goal and the other targets are unchanged.
+  Results: `discovery/PengPal/sprint-6/findings.md`.
