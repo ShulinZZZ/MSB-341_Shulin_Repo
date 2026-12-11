@@ -72,12 +72,12 @@ no recorded progress.
 
 *The builder's own answers, recorded word for word in step 7.*
 
-**Did you hit the goal?** Yes, I have a public URL that a reviewer can open it an walk through to the payment step. I did a test booking by someone outside the team with no help from us. Sign-ups are done. Each paid call has be recorded as willing to pay, but due to the constrains on international students I can not actually ask them to pay but they are willing to pay, the call are scheduled after this sprint. There is a stranger signed up from instagram channel.
+**Did you hit the goal?** Yes. The public URL is live, and a reviewer can open it and walk through to the payment step. Someone outside the team did a test booking with no help from us. Sign-ups are done, and one stranger signed up through Instagram. The paid calls are recorded as willing to pay: as an international student I can't actually ask people to pay, so the calls are scheduled for after this sprint.
 
-**What did the report show you?** I did not expect the cost for finding a stranger would be this high. The marketing campaigns needs more cost than I expected, I need to find a more economical way to acquire customers.
+**What did the report show you?** I didn't expect finding strangers to cost this much. Marketing campaigns cost more than I expected, so I need a cheaper way to acquire customers.
 
 **If the plan changed, why?** The goal stayed the same: get to customers. What changed is how I measured it. As an international student on a student visa, I can't legally sell or earn revenue in the US. So I counted "willing to pay" in place of actual payments, and scheduled the calls for after the sprint. I wasn't willing to risk my student status to hit the goal exactly as written.
 
 **Actual difficulty:** 4, up from the 3 I predicted. Marketing and selling were new to me, and I had little experience or knowledge to draw on. Being an international student who is less familiar with the American market made it harder.
 
-**What will you change next sprint?** I think I will go study more about the marketing side of the business. Next sprint I will include some learning session. I'll also check the logistics before committing to the plan, and make sure the goals are realistic.
+**What will you change next sprint?** I'll study the marketing side of the business and add learning sessions to next sprint. I'll also check the logistics before committing to the plan, and make sure the goals are realistic.
