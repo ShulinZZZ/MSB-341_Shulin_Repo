@@ -1,9 +1,8 @@
 # PengPal Sprint 6 findings: can strangers find, book and commit to pay?
 
 **Window:** Nov 25 – Dec 9, 2026
-**Source:** the team's validation tracker, transcribed into this folder on Dec 10. Sign-ups came
-through a Supabase form, separate from the live site's `?join` page (which has no
-Formspree ID), and are stored in a Supabase table. No names, emails or phone numbers appear here. IDs: B01–B21 for test bookings
+**Source:** the team's validation tracker, transcribed into this folder on Dec 10. Sign-ups are
+logged in the team's tracker and a Supabase table. No names, emails or phone numbers appear here. IDs: B01–B21 for test bookings
 (renamed from the tracker's T01–T21 so they don't clash with interview IDs T01–T26), P01–P17 for
 people who signed up, and Host-S01–S16 for hosts.
 **Payment:** no money was taken. Under decision 007 (student visa rules), a "paid call" here means
@@ -27,16 +26,18 @@ a stranger said yes to paying $20 for the call, and the call is booked for after
 
 ## Sign-ups and willingness to pay, by channel
 
-| Channel | Sign-ups | Said yes to $20 | Spent (as recorded) | Spent per sign-up |
+| Channel | Effort | Cost (USD) | Sign-ups | Said yes to $20 |
 |---|---|---|---|---|
-| Poster/Flyer | 7 | 5 | 20 | ~2.9 |
-| Facebook Group | 6 | 3 | 7 | ~1.2 |
-| Instagram comment | 4 | 4 | 170 | 42.5 |
-| **Total** | **17** | **12 (71%)** | **197** | **~11.6** |
+| Poster/Flyer | 20 posters and flyers | 5 (printing) | 7 | 5 |
+| Facebook Group | 7 posts | 0 | 6 | 3 |
+| Instagram | 170 comments on other people's posts and reels | 0 | 4 | 4 |
+| **Total** | | **5** | **17** | **12 (71%)** |
 
-- Instagram cost the most per sign-up by far, but all 4 of its sign-ups said yes to $20. These
-  are also the only sign-ups marked as strangers.
-- Facebook groups were the cheapest per sign-up but had the lowest yes rate (3 of 6).
+- No paid ads. The only money spent was $5 to print posters and flyers. The real cost was time.
+- Instagram took the most effort per sign-up (about 42 comments each), but all 4 of its sign-ups
+  said yes to $20. These are also the only sign-ups marked as strangers.
+- Posters brought the most sign-ups. Facebook groups took the least effort per sign-up (about 1
+  post each) but had the lowest yes rate (3 of 6).
 
 ## What non-buyers would do instead
 
@@ -61,10 +62,7 @@ a stranger said yes to paying $20 for the call, and the call is booked for after
 
 ## Data notes
 
-- P16's scheduled call is recorded as 2025-12-15, likely a typo for 2026-12-15.
-- Host IDs Host-S01–S16 come from the tracker. `hosts.md` documents only H1–H3, so the other hosts
-  are not yet written up in the repo.
-- The marketing amounts have no currency recorded. The poster row's currency column holds "5"
-  (possibly the number of posters).
+- Hosts are listed in `discovery/PengPal/hosts.md` (Sprint 6 hosts section).
 - "Stranger" is marked only for Instagram sign-ups. Facebook-group and poster sign-ups may also be
   strangers, but the tracker doesn't say.
+- B17 got stuck; where was not recorded.

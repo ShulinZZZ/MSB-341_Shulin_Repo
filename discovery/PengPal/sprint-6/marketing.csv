@@ -1,8 +1,8 @@
-date,channel,activity,amount_spent,currency_column_as_recorded
-2026-11-25,Facebook Group,Post,3,N/A
-2026-11-25,Instagram comment,Comment,50,N/A
-2026-11-25,Poster/Flyer,Put up posters,20,5
-2026-11-30,Facebook Group,Post,2,N/A
-2026-11-30,Instagram comment,Comment,60,N/A
-2026-12-03,Facebook Group,Post,2,N/A
-2026-12-03,Instagram comment,Comment,60,N/A
+date,channel,activity,count,cost_usd
+2026-11-25,Facebook Group,Posts,3,0
+2026-11-25,Instagram,Comments on other people's posts and reels,50,0
+2026-11-25,Poster/Flyer,Put up posters and flyers,20,5
+2026-11-30,Facebook Group,Posts,2,0
+2026-11-30,Instagram,Comments on other people's posts and reels,60,0
+2026-12-03,Facebook Group,Posts,2,0
+2026-12-03,Instagram,Comments on other people's posts and reels,60,0

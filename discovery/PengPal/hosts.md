@@ -112,3 +112,30 @@
 - Record the date each host agreed and the date of each video ID check.
 - Confirm H2's English level. If she mainly speaks Japanese, she fits Japanese travelers better than the Western first-timer persona.
 - Decide how to handle H3's wish for some pay, given decision 005. Note that H3 holds a 导游证, so keep his recruiting copy and profile framed as a language-exchange friend, not a guide.
+
+## Sprint 6 hosts (Host-S01–S16)
+
+Sprint 6 used a wider host list with IDs Host-S01–S16, from the team's validation tracker. Which of
+these are H1–H3 above is not recorded. Profiles (age, area, English level, verification) for S04–S16
+are not written up yet. Only IDs and Sprint 6 matches are listed here.
+
+| Host | Sprint 6 matches (see `sprint-6/willing-to-pay.csv`) |
+|---|---|
+| S01 | P10 |
+| S02 | P11, P13 |
+| S03 | P01, P02 |
+| S04 | P03, P06, P09 |
+| S05 | P04 |
+| S06 | P05 |
+| S07 | none |
+| S08 | P07, P08 |
+| S09 | P14, P15 |
+| S10 | P17 |
+| S11 | none |
+| S12 | none |
+| S13 | none |
+| S14 | P12 |
+| S15 | none |
+| S16 | P16 |
+
+**Open:** write a profile for each S-host in the format above (H1–H3), and record which S-IDs are H1–H3.
