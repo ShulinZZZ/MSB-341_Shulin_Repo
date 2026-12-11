@@ -1,8 +1,9 @@
 # PengPal Sprint 6 findings: can strangers find, book and commit to pay?
 
 **Window:** Nov 25 – Dec 9, 2026
-**Source:** the team's validation tracker, transcribed into this folder on Dec 10. Sign-ups are
-stored in Supabase. No names, emails or phone numbers appear here. IDs: B01–B21 for test bookings
+**Source:** the team's validation tracker, transcribed into this folder on Dec 10. Sign-ups came
+through a Supabase form, separate from the live site's `?join` page (which has no
+Formspree ID), and are stored in a Supabase table. No names, emails or phone numbers appear here. IDs: B01–B21 for test bookings
 (renamed from the tracker's T01–T21 so they don't clash with interview IDs T01–T26), P01–P17 for
 people who signed up, and Host-S01–S16 for hosts.
 **Payment:** no money was taken. Under decision 007 (student visa rules), a "paid call" here means
