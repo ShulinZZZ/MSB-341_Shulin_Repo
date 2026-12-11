@@ -80,4 +80,4 @@ no recorded progress.
 
 **Actual difficulty:** 4, up from the 3 I predicted. Marketing and selling were new to me, and I had little experience or knowledge to draw on. Being an international student who is less familiar with the American market made it harder.
 
-**What will you change next sprint?** I think I will go study more about the marketing side of the business. Next sprint I will include some learning session.
+**What will you change next sprint?** I think I will go study more about the marketing side of the business. Next sprint I will include some learning session. I'll also check the logistics before committing to the plan, and make sure the goals are realistic.
